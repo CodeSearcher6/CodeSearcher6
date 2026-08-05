@@ -8,7 +8,7 @@ Computer Engineering graduate (BSc, 2026) who learns by building. I test softwar
 🛠️ Tech: C# · .NET · Unity · Kotlin · SQL · SQLite · REST APIs · Git · Linux
 
 ### 🚀 Featured projects
-- **[qa-portfolio](https://github.com/CodeSearcher6/qa-portfolio) — bug reports, test cases & QA artifacts (incl. a real defect found & reported in Ubisoft's account recovery, escalated)
+- [qa-portfolio](https://github.com/CodeSearcher6/qa-portfolio) — bug reports, test cases & QA artifacts (incl. a real defect found & reported in Ubisoft's account recovery, escalated)
 - **[City Runner](https://github.com/CodeSearcher6/city-runner)** — 3D endless runner for Android, built in Unity (C#)
 - **[SMPReader](https://github.com/CodeSearcher6/SMPReader)** — offline-first e-book reader for Android (Kotlin, Room)
 - **[DBDPerkBot](https://github.com/CodeSearcher6/DBDPerkBot)** — Discord bot that generates and filters Dead by Daylight perks (C#)
