@@ -8,13 +8,12 @@ Computer Engineering graduate (BSc, 2026) who learns by building. I test softwar
 🛠️ Tech: C# · .NET · Unity · Kotlin · SQL · SQLite · REST APIs · Git · Linux
 
 ### 🚀 Featured projects
-- [qa-portfolio](https://github.com/CodeSearcher6/qa-portfolio) — bug reports, test cases & QA artifacts (incl. a real defect found & reported in Ubisoft's account recovery, escalated)
+- **[QA-Portfolio](https://github.com/CodeSearcher6/qa-portfolio)** — bug reports, test cases & QA artifacts (incl. a real defect found & reported in Ubisoft's account recovery, escalated)
 - **[City Runner](https://github.com/CodeSearcher6/city-runner)** — 3D endless runner for Android, built in Unity (C#)
-- **[SMPReader](https://github.com/CodeSearcher6/SMPReader)** — offline-first e-book reader for Android (Kotlin, Room)
-- **[DBDPerkBot](https://github.com/CodeSearcher6/DBDPerkBot)** — Discord bot that generates and filters Dead by Daylight perks (C#)
-- **[CatFactsApp](https://github.com/CodeSearcher6/CatFactsApp)** — fetches random cat facts from a REST API (C#)
-- **[Mahjong](https://github.com/CodeSearcher6/MahjongCourseWork)** — Mahjong game built in C#
-
+- **[Mahjong](https://github.com/CodeSearcher6/MahjongCourseWork)** — desktop game with hint system (C#, WPF)
+- **[CatFactsApp](https://github.com/CodeSearcher6/CatFactsApp)** — REST API + SQLite console app (C#)
+- **[DBDPerkBot](https://github.com/CodeSearcher6/DBDPerkBot)** — Discord bot with local DB (C#)
+- **[SMPReader](https://github.com/CodeSearcher6/SMPReader)** — offline-first e-book reader (Kotlin, Room)
 📫 Email: zasiadko1774@gmail.com · LinkedIn: linkedin.com/in/vladyslav-suprun-3a4a4b341
 
 *Open to Junior / Trainee QA (Manual) and Junior C# / .NET Developer roles.*
